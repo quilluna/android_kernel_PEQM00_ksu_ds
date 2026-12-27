@@ -164,6 +164,8 @@ __SC_COMP_3264(__NR3264_ftruncate, sys_ftruncate64, sys_ftruncate, \
 __SC_COMP(__NR_fallocate, sys_fallocate, compat_sys_fallocate)
 #define __NR_faccessat 48
 __SYSCALL(__NR_faccessat, sys_faccessat)
+#define __NR_faccessat2 439
+__SYSCALL(__NR_faccessat2, sys_faccessat2)
 #define __NR_chdir 49
 __SYSCALL(__NR_chdir, sys_chdir)
 #define __NR_fchdir 50
@@ -740,9 +742,10 @@ __SYSCALL(__NR_rseq, sys_rseq)
 __SYSCALL(__NR_pidfd_send_signal, sys_pidfd_send_signal)
 #define __NR_pidfd_open 434
 __SYSCALL(__NR_pidfd_open, sys_pidfd_open)
-
+#define __NR_close_range 436
+__SYSCALL(__NR_close_range, sys_close_range)
 #undef __NR_syscalls
-#define __NR_syscalls 435
+#define __NR_syscalls 440
 
 /*
  * 32 bit systems traditionally used different
